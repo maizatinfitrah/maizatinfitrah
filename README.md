@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="./academic-banner.png" alt="Academic research banner" width="100%">
+</p>
+
+
 <h1 align="center">Dr. Maizatin Fitrah Akbar</h1>
 
 <p align="center">
