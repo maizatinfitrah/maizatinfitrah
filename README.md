@@ -14,7 +14,11 @@
   Faculty of Dentistry<br>
   Universiti Kebangsaan Malaysia (UKM)
 </p>
-
+<p align="center">
+  <a href="https://maizatinfitrah.github.io/"><img src="https://img.shields.io/badge/Academic%20ePortfolio-14253D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Academic ePortfolio"></a>
+  <a href="https://orcid.org/0009-0002-9947-3934"><img src="https://img.shields.io/badge/ORCID-689F38?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://scholar.google.com/citations?user=pfwZyD8AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+</p>
 ---
 
 ## About Me
